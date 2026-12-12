@@ -44,11 +44,11 @@ Scripts are intended for educational,
 laboratory and authorized IT environments.
 --------------------------------------------------------------------------------------------------------------------
 
-### Acerca de este proyecto
+## Acerca de este proyecto
 
 Este repositorio contiene scripts de PowerShell diseñados para automatizar tareas de soporte TI y administración.
 
-### Tecnologías
+## Tecnologías
 
 - PowerShell
 - Administración de Windows
@@ -56,24 +56,24 @@ Este repositorio contiene scripts de PowerShell diseñados para automatizar tare
 - Microsoft 365
 - Automatización de soporte TI
 
-### Categorías de proyectos
+## Categorías de proyectos
 
-#### Automatización de Outlook
+### Automatización de Outlook
 Scripts para organizar correos electrónicos, monitorear mensajes importantes y generar reportes.
 
-#### Administración de impresoras
+### Administración de impresoras
 Scripts para instalar, eliminar y administrar impresoras de Windows.
 
-#### Administración de Windows
+### Administración de Windows
 Scripts para recopilar información del sistema y automatizar tareas administrativas.
 
-### Autor
+## Autor
 
 Luis Cereceda
 
 Soporte TI | Automatización con PowerShell | 
 Administración de Microsoft 365
 
-### Aviso
+## Aviso
 
 Los scripts están destinados a entornos educativos, de laboratorio y de TI autorizados.
